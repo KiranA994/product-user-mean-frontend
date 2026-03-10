@@ -1,0 +1,19 @@
+table{
+    width: 100%;
+}
+
+.toolbar{
+    display: flex;
+    justify-content: flex-end;
+    margin: 12px 0;
+}
+
+.action{
+    vertical-align: middle;
+}
+
+
+.action fa-icon{
+    margin-right: 10px;
+}
+

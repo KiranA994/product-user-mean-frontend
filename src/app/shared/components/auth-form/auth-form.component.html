@@ -1,0 +1,40 @@
+<div class="form-container">
+  <div class="container">
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+      <h1>{{ title }}</h1>
+
+      <input type="text" placeholder="Username" formControlName="username">
+      <div class="error">
+           @if (form.get('username')?.invalid && 
+          (form.get('username')?.touched || form.get('username')?.dirty || submitted)) {
+              Username is required
+          }
+      </div>
+
+      <div class="password-field">
+        <input [type]="showPassword ? 'text' : 'password'" placeholder="Password" formControlName="password">
+        <div class="password-toggle-icon">
+          @if(showPassword){
+            <fa-icon [icon]="['fas', 'eye']" (click)="togglePassword()" style="cursor: pointer;"></fa-icon>
+          }
+          @else {
+            <fa-icon [icon]="['fas', 'eye-slash']" (click)="togglePassword()" style="cursor: pointer;"></fa-icon>
+          }
+        </div>
+      </div>
+      <div class="error">
+        @if (form.get('password')?.invalid && 
+        (form.get('password')?.touched || form.get('password')?.dirty || submitted)) {
+            Password is required
+        }
+      </div>
+
+      <button type="submit">{{ submitText }}</button>
+    </form>
+
+    <div class="login">
+      {{ alternateText }} <a [routerLink]="alternateLink">{{ alternateLinkText }}</a>
+    </div>
+  </div>
+</div>
+

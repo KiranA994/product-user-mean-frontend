@@ -1,0 +1,6 @@
+<mat-toolbar color="primary" *ngIf="auth.isLoggedIn$ | async">
+  <a mat-button routerLink="/products">Products</a>
+  <span class="spacer"></span>
+  <button mat-button (click)="logout()">Logout</button>
+</mat-toolbar>
+

@@ -1,0 +1,96 @@
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container{
+  width: 420px;
+  border: 2px solid #e7e7e7;
+  border-radius: 5px;
+  background-color: white;
+  padding: 30px;
+}
+
+
+h1 {
+  font-size: 35px;
+  text-align: center;
+  color: #032F62;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+input {
+  padding: 10px 5px;
+  border-radius: 3px;
+  box-sizing: border-box;
+  border: 1px solid rgb(66, 61, 61);
+}
+
+
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 20px;
+  border-radius: 3px;
+  background-color: rgba(3, 47, 98, 0.801);
+  color: white;
+}
+
+.sign-up{
+  display: flex;
+  justify-content: center;
+  margin-block: 10px;
+  color: #000;
+}
+
+.sign-up a{
+  color: #d39e00;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.error{
+  color: red;
+  font-size: 16px;
+}
+
+.login{
+  text-align: center;
+  margin-block: 10px;
+  color: #000;
+}
+.login a{
+  color: #d39e00;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.password-toggle-icon {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
